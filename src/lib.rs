@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-data-completeness: data completeness model.
 //!
 //! Real implementation: coverage, required fields, and validation.

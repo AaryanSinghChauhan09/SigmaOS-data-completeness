@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-data-completeness — persistent requirement store CLI.
 //!
 //! Commands:
