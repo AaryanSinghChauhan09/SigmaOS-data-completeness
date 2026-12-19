@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-completeness-maintenance
-description: Maintain SigmaOS-data-completeness (system): Data completeness checker with coverage requirements and field validation
+description: "Maintain SigmaOS-data-completeness (system): Data completeness checker with coverage requirements and field validation"
 ---
 
 # SigmaOS-data-completeness Maintenance & Parity Skill
