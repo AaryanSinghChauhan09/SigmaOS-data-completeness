@@ -4,7 +4,7 @@ Data completeness checker with coverage requirements and field validation
 
 ## Overview
 
-`SigmaOS-data-completeness` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-completeness` — Data completeness checker with coverage requirements and field validation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
