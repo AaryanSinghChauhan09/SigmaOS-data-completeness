@@ -4,7 +4,7 @@ Data completeness checker with coverage requirements and field validation
 
 ## Component contract
 
-- **Provides:** data-completeness, coverage-checking, field-validation
+- **Provides:** `data-completeness`, `coverage-checking`, `field-validation`
 - **Maturity:** Implemented
 - **Language:** rust
 
