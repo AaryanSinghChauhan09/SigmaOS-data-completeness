@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Data completeness checker with coverage requirements and field validation"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
