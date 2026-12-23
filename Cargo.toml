@@ -3,6 +3,7 @@ name = "sigmaos_data_completeness"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-completeness"
 description = "Data completeness checker with coverage requirements and field validation"
 
 [lib]
